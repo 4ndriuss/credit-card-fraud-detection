@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Dataset (too large for git, ~150 MB)
+archive/
+archive.zip
+*.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
